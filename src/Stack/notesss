@@ -1,0 +1,31 @@
+                    Stacks
+         1.first in last out FILO
+         2.last in first out LIFO
+         3. unlimited size
+insert at top only
+remove at top only
+only look at the peak
+
+Statck <Interger> st = new Stack<>();
+
+st.push(50); //add
+st. push(10);
+st.push(70);
+
+sout(st.peak());
+st.pop(); // remove
+
+push ,pop , peak o(1)
+
+// traversing the stack
+
+peak ,add & remove at any position
+get(2);
+      |
+      |
+      |
+      |
+ st   |   st2
+
+
+
